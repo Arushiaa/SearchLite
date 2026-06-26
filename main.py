@@ -34,8 +34,6 @@ while True:
 
     end = time.perf_counter()
 
-    print(f"Query Time: {end - start:.6f} s")
-
     if query.lower() == "exit":
         break
         
@@ -94,5 +92,7 @@ while True:
 
         for doc, score in ranked_results:
             print(f"{doc} ({score:.4f})")
+
+    print(f"Query Time: {end - start:.6f} s")
 
     print()

@@ -5,6 +5,9 @@ SearchLite is a lightweight document retrieval engine built in Python that suppo
 The project demonstrates the core concepts behind modern search systems, including inverted indexing, positional indexing, information retrieval, and relevance ranking.
 
 ---
+## Demo
+
+![SearchLite Demo](assets/demo.png)
 
 ## Features
 
