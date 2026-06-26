@@ -1,0 +1,1 @@
+Information retrieval systems organise, index, and rank large collections of documents to satisfy user queries efficiently.

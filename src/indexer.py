@@ -18,3 +18,24 @@ def build_index(documents):
             inverted_index[token][doc_id] += 1
 
     return dict(inverted_index)
+
+def build_positional_index(documents):
+
+    positional_index = defaultdict(
+        lambda: defaultdict(list)
+    )
+
+    for doc_id, text in documents.items():
+
+        tokens = preprocess(text)
+
+        for position, token in enumerate(tokens):
+
+            positional_index[token][doc_id].append(
+                position
+            )
+
+    return {
+        term: dict(postings)
+        for term, postings in positional_index.items()
+    }

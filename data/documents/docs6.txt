@@ -1,0 +1,1 @@
+Natural language processing combines linguistics and machine learning to analyse and generate human language.

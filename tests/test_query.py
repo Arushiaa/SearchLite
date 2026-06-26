@@ -1,6 +1,7 @@
 from src.query_processor import (
     search_term,
-    boolean_search
+    boolean_search,
+    phrase_search
 )
 
 
@@ -69,3 +70,21 @@ def test_boolean_not():
         "machine NOT graphics",
         index
     ) == {"doc1", "doc2"}
+
+def test_phrase_search():
+
+    positional_index = {
+        "machine": {
+            "doc1": [0],
+            "doc2": [0]
+        },
+        "learning": {
+            "doc1": [1],
+            "doc2": [5]
+        }
+    }
+
+    assert phrase_search(
+        "machine learning",
+        positional_index
+    ) == {"doc1"}

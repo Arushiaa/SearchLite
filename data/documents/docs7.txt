@@ -1,0 +1,1 @@
+Machine learning and computer vision are closely related fields that power applications such as object detection and image classification.

@@ -1,0 +1,1 @@
+Search engines use inverted indexes and ranking algorithms to retrieve relevant web pages from massive datasets.

@@ -1,1 +1,1 @@
-Deep learning is a branch of machine learning.
+Neural networks are computational models inspired by the human brain and are widely used in deep learning applications.

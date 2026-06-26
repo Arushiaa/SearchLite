@@ -1,1 +1,1 @@
-Computer graphics and vision are related fields.
+Computer vision focuses on enabling machines to interpret and understand visual information from images and videos.
