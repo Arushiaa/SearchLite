@@ -1,7 +1,9 @@
 from src.storage import load_documents
 from src.indexer import build_index
-from src.query_processor import search_term
-
+from src.query_processor import (
+    search_term,
+    boolean_search
+)
 
 docs = load_documents("data/documents")
 index = build_index(docs)
@@ -16,7 +18,10 @@ while True:
     if query.lower() == "exit":
         break
 
-    results = search_term(query, index)
+    if " " in query:
+        results = boolean_search(query, index)
+    else:
+        results = search_term(query, index)
 
     if results:
         for doc in sorted(results):

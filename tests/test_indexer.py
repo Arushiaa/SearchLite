@@ -10,7 +10,16 @@ def test_build_index():
     }
 
     index = build_index(docs)
+    assert index["machine"] == {
+        "doc1": 1,
+        "doc3": 1
+    }
 
-    assert index["machine"] == {"doc1", "doc3"}
-    assert index["learning"] == {"doc1", "doc2"}
-    assert index["deep"] == {"doc2"}
+    assert index["learning"] == {
+        "doc1": 1,
+        "doc2": 1
+    }
+
+    assert index["deep"] == {
+        "doc2": 1
+    }
